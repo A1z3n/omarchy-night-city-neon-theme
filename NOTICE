@@ -1,0 +1,16 @@
+Night City Neon — third-party artwork notice
+
+The wallpapers in backgrounds/ are community artwork. Some were downloaded
+from Wallhaven, others were provided by the author of this theme. All rights
+to those images belong to their original creators; this repository does not
+grant a license to redistribute or reuse them beyond viewing them as part of
+the theme.
+
+The intros in backgrounds/intros/ were generated with AI video tools by the
+author of this theme.
+
+The MIT license in LICENSE covers colors.toml, README.md and NOTICE only. It
+does not cover the images or videos.
+
+If you own one of the images and want it removed or credited differently,
+open an issue in this repository.
