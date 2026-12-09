@@ -41,6 +41,23 @@ background loop on its own.
 | blue | `#00A3FF` |
 | orange | `#FF8A00` |
 
+## Add the animation and bar spectrum
+
+The optional addons — the audio-reactive wallpaper aura and the five-bar
+spectrum next to the playing track — live in a separate plugin:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/A1z3n/omarchy-night-city-neon-addons/main/install.sh)
+```
+
+or step by step:
+
+```bash
+omarchy plugin add https://github.com/A1z3n/omarchy-night-city-neon-addons --enable --yes
+omarchy bar move alexey.night-city-neon --after omarchy.media
+omarchy restart shell
+```
+
 ## Rights
 
 The palette and this text are MIT (see `LICENSE`). The wallpapers and intros
